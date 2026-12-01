@@ -1,5 +1,9 @@
-# Print da execução
+# Prints da execução — Heróis do Jogo
 
-Execute este projeto no NetBeans com F6 e tire um print real da janela de saída.
-Salve a imagem nesta pasta como **print-execucao.png** e envie ao GitHub.
-O arquivo de imagem ainda precisa ser incluído pelo aluno.
+Dados dos personagens e demonstração dos ataques:
+
+![Heróis e ataques](print-execucao-1.png)
+
+Situação após os ataques e finalização da aplicação:
+
+![Resultado dos ataques e execução concluída](print-execucao-2.png)

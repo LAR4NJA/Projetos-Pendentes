@@ -12,9 +12,6 @@ Sistema de terminal para gerenciar livros, membros, empréstimos e devoluções 
 Conceitos: classes, objetos, construtores, encapsulamento, associação entre objetos, métodos e listas.
 Os dados permanecem somente em memória e são reiniciados quando a aplicação é aberta novamente.
 
-## Executar
+## Prints da execução
 
-NetBeans: **Arquivo → Abrir Projeto → BibliotecaSimples → F6**. Classe principal: **biblioteca.Main**.
-Cadastre um livro e um membro, use os IDs para emprestar e devolver. Consulte o guia principal para a sequência completa.
-Tire o print da saída e salve em **prints/print-execucao.png**.
-Alternativa no Windows: execute **executar.bat** com JDK instalado.
+[Ver imagens da aplicação em execução](prints)

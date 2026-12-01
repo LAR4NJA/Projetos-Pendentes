@@ -9,8 +9,6 @@ Aplicação Java de terminal que representa heróis usando POO.
 
 Conceitos: classes, objetos, construtor, encapsulamento, métodos e interação entre objetos.
 
-## Executar
+## Prints da execução
 
-NetBeans: **Arquivo → Abrir Projeto → HeroisDoJogo → F6**. Classe principal: **herois.Main**.
-A demonstração é automática. Tire o print da saída e salve em **prints/print-execucao.png**.
-Alternativa no Windows: execute **executar.bat** com JDK instalado.
+[Ver imagens da aplicação em execução](prints)
