@@ -1,5 +1,5 @@
-# Print da execução
+# Print da execução — Biblioteca Simples
 
-Execute este projeto no NetBeans com F6 e tire um print real da janela de saída.
-Salve a imagem nesta pasta como **print-execucao.png** e envie ao GitHub.
-O arquivo de imagem ainda precisa ser incluído pelo aluno.
+Captura da aplicação em execução, mostrando o menu e o cadastro de um livro.
+
+![Biblioteca Simples em execução](print-execucao.png)
